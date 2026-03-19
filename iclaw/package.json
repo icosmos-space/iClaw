@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@ant-design/icons": "^6.1.0",
+    "@ant-design/x": "^2.4.0",
+    "@ant-design/x-markdown": "^2.4.0",
+    "@ant-design/x-sdk": "^2.4.0",
+    "antd": "^6.3.3",
+    "antd-style": "^4.1.0",
+    "dayjs": "^1.11.20"
+  }
+}
